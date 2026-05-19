@@ -2,7 +2,8 @@ package com.diaries.library.service.impl;
 
 import com.diaries.library.domain.CreateBookRequest;
 import com.diaries.library.domain.UpdateBookRequest;
-import com.diaries.library.entity.Book;
+import com.diaries.library.domain.entity.Book;
+import com.diaries.library.exception.BookNotFoundException;
 import com.diaries.library.repository.BookRepository;
 import com.diaries.library.service.BookService;
 import jakarta.transaction.Transactional;
@@ -10,7 +11,6 @@ import org.springframework.data.domain.Sort;
 import org.springframework.stereotype.Service;
 
 import java.util.List;
-import java.util.Optional;
 import java.util.UUID;
 
 @Service
@@ -46,7 +46,7 @@ public class BookServiceImpl implements BookService {
 
     @Override
     public Book updateBook(UUID bookId, UpdateBookRequest request) {
-        Book existingBook = bookRepository.findById(bookId).orElseThrow(()-> new RuntimeException("Book not found!"));
+        Book existingBook = bookRepository.findById(bookId).orElseThrow(()-> new BookNotFoundException(bookId));
         existingBook.setTitle(request.title());
         existingBook.setAuthor(request.author());
         existingBook.setIsbn(request.isbn());

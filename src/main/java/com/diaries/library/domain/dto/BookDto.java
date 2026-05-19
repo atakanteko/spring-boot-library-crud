@@ -1,4 +1,4 @@
-package com.diaries.library.dto;
+package com.diaries.library.domain.dto;
 
 import java.util.UUID;
 

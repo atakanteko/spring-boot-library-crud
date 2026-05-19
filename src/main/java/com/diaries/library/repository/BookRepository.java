@@ -1,6 +1,6 @@
 package com.diaries.library.repository;
 
-import com.diaries.library.entity.Book;
+import com.diaries.library.domain.entity.Book;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.UUID;

@@ -1,4 +1,4 @@
-package com.diaries.library.dto;
+package com.diaries.library.domain.dto;
 
 import jakarta.annotation.Nullable;
 import jakarta.validation.constraints.NotBlank;

@@ -1,4 +1,4 @@
-package com.diaries.library.entity;
+package com.diaries.library.domain.entity;
 
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;

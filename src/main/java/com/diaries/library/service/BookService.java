@@ -2,7 +2,7 @@ package com.diaries.library.service;
 
 import com.diaries.library.domain.CreateBookRequest;
 import com.diaries.library.domain.UpdateBookRequest;
-import com.diaries.library.entity.Book;
+import com.diaries.library.domain.entity.Book;
 
 import java.util.List;
 import java.util.UUID;
